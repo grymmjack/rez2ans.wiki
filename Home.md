@@ -4,6 +4,10 @@
 > Converts Images to ANSI
 <img width="128" alt="rez2ans AI Logo" src="https://github.com/user-attachments/assets/1f7f2680-a189-46e0-a43a-d3792e439f8d" />
 
+rez2ans is created by [Sudden Death](mailto:suddendeath@email.com) 
+- Creators of Intense Art (CIA) Co-founder
+- CIADraw Programmer
+
 ## Pages of Note
 
 - 📝 [User Instructions](https://github.com/grymmjack/rez2ans/wiki/User-Instructions)
