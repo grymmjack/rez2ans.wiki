@@ -8,6 +8,10 @@ rez2ans is created by [Sudden Death](mailto:suddendeath@email.com)
 - Creators of Intense Art (CIA) Co-founder
 - CIADraw Programmer
 
+## Download
+- rez2ans for Windows
+- rez2ans for Linux
+
 ## Pages of Note
 
 - 📝 [User Instructions](https://github.com/grymmjack/rez2ans/wiki/User-Instructions)
