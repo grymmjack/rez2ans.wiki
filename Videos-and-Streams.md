@@ -12,4 +12,6 @@ In this video we go over the updated beta program Sudden Death co-founder of CIA
 
 ## Streams
 
+- 🕹️ [Twitch](https://www.twitch.tv/sudden_death_thg)
+
 Coming soon
