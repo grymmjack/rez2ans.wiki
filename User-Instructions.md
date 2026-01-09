@@ -238,8 +238,8 @@ When saving ANSI, you’ll typically have options like:
 
 Before you ship it to the BBS:
 
-[ ] It’s 80 columns wide (always)
-[ ] You’ve previewed it in something real (PabloDraw/TheDraw/SyncTerm/etc.)
-[ ] SAUCE is set (Title/Author/Group) for proper cred
-[ ] If it uses iCE tricks, you set the iCE flag
-[ ] You didn’t accidentally Alt+R and nuke your perfect settings (RIP)
+[ ] It’s 80 columns wide (always)  
+[ ] You’ve previewed it in something real (PabloDraw/TheDraw/SyncTerm/etc.)  
+[ ] SAUCE is set (Title/Author/Group) for proper cred  
+[ ] If it uses iCE tricks, you set the iCE flag  
+[ ] You didn’t accidentally Alt+R and nuke your perfect settings (RIP)  
