@@ -1,1 +1,4 @@
-- [Discord](https://discord.gg/MZh2bsfR)
+- 💬 [Discord](https://discord.gg/MZh2bsfR)
+- 📝 [User Instructions](https://github.com/grymmjack/rez2ans/wiki/User-Instructions)
+- ↔️ [Conversion Settings](https://github.com/grymmjack/rez2ans/wiki/Conversion-Settings)
+- 🎚️ [Image Adjustments](https://github.com/grymmjack/rez2ans/wiki/Image-Adjustments)
