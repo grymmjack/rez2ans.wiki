@@ -1,3 +1,7 @@
+## DOWNLOAD
+- 💾 [rez2ans for Windows](https://github.com/grymmjack/rez2ans/releases/download/0.2b/rez2ans02b-Win32.zip)
+- 💾 [rez2ans for Linux](https://github.com/grymmjack/rez2ans/releases/download/0.2b/rez2ans02b-Linux-x64.zip)
+
 ### COMMUNITY
 - 💬 [Discord](https://discord.gg/MZh2bsfR)
 
