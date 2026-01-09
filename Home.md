@@ -9,8 +9,8 @@ rez2ans is created by [Sudden Death](mailto:suddendeath@email.com)
 - CIADraw Programmer
 
 ## Download
-- rez2ans for Windows
-- rez2ans for Linux
+- [rez2ans for Windows](https://github.com/grymmjack/rez2ans/releases/download/0.2b/rez2ans02b-Win32.zip)
+- [rez2ans for Linux](https://github.com/grymmjack/rez2ans/releases/download/0.2b/rez2ans02b-Linux-x64.zip)
 
 ## Pages of Note
 
